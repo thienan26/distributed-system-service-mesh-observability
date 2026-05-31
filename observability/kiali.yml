@@ -1,0 +1,13 @@
+auth:
+  strategy: "anonymous"
+
+external_services:
+  prometheus:
+    url: http://prometheus:9090
+
+service:
+  web_root: /kiali
+
+deployment:
+  accessible_namespaces:
+    - '**'
